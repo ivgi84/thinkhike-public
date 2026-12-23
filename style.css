@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d2330;--muted:#5b6475;--line:#dde1e8;--link:#2b5fd9;--card:#f5f7fa;--ph-bg:#fff3b0;--ph-fg:#5a4300}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--fg:#e6e9ef;--muted:#9aa3b2;--line:#2b3140;--link:#8fb1ff;--card:#1a1e28;--ph-bg:#5a4a00;--ph-fg:#ffe98a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1rem}
+.top{border-bottom:1px solid var(--line);background:var(--card)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:center;justify-content:space-between;padding-top:.5rem;padding-bottom:.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+nav a,.lang{color:var(--fg);text-decoration:none;padding:.35rem 0}
+nav a[aria-current]{font-weight:700;border-bottom:2px solid var(--link)}
+.lang{border:1px solid var(--line);border-radius:6px;padding:.2rem .6rem;color:var(--link)}
+a{color:var(--link)}
+main{padding-top:1.25rem;padding-bottom:2rem}
+h1{font-size:1.7rem;line-height:1.25;margin:.5rem 0 1rem}
+h2{font-size:1.3rem;margin:2rem 0 .5rem;line-height:1.3}
+h3{font-size:1.1rem;margin:1.5rem 0 .4rem}
+p,ul{margin:.6rem 0}
+ul{padding-left:1.3rem}li{margin:.25rem 0}
+.lead{font-size:1.1rem;color:var(--muted)}
+.small{font-size:.9rem;color:var(--muted)}
+.links{list-style:none;padding:0}.links li{padding:.6rem .8rem;margin:.4rem 0;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.tw{overflow-x:auto;margin:.8rem 0}
+table{border-collapse:collapse;width:100%;font-size:.85rem}
+th,td{border:1px solid var(--line);padding:.4rem .45rem;text-align:left;vertical-align:top}
+th{background:var(--card)}
+mark.ph{background:var(--ph-bg);color:var(--ph-fg);padding:0 .2em;border-radius:3px;font-weight:700}
+footer{border-top:1px solid var(--line);padding-top:1rem;padding-bottom:2rem;color:var(--muted);font-size:.9rem}
